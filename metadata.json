@@ -1,0 +1,6 @@
+{
+  "name": "SAFE BHARAT AI",
+  "description": "AI-Powered Digital Public Safety Intelligence Platform - Defeating Counterfeiting, Fraud & Digital Arrest Scams",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
